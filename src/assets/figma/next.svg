@@ -1,0 +1,16 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="20.9999" height="19.32" viewBox="0 0 20.9999 19.32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Next">
+<path id="Polygon 1" d="M3.18 10.526C2.51333 10.1411 2.51333 9.17887 3.18 8.79397L14.67 2.16022C15.3367 1.77532 16.17 2.25644 16.17 3.02624L16.17 16.2938C16.17 17.0636 15.3367 17.5447 14.67 17.1598L3.18 10.526Z" fill="url(#paint0_linear_0_21)"/>
+<rect id="Rectangle 8" y="3.36" width="1.68" height="12.6" rx="0.84" fill="url(#paint1_linear_0_21)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_21" x1="1.68" y1="9.66" x2="21" y2="9.66" gradientUnits="userSpaceOnUse">
+<stop stop-color="#7CC4DA"/>
+<stop offset="1" stop-color="#91A6AC"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_21" x1="0.84" y1="3.36" x2="0.84" y2="15.96" gradientUnits="userSpaceOnUse">
+<stop stop-color="#7CC4DA"/>
+<stop offset="1" stop-color="#91A6AC"/>
+</linearGradient>
+</defs>
+</svg>

@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Dynamic Island PC Bridge",
+  "version": "1.0.0",
+  "description": "Connects Chrome/Edge tabs and downloads to the Dynamic Island PC desktop app.",
+  "permissions": ["tabs", "alarms", "downloads"],
+  "host_permissions": ["ws://127.0.0.1/*"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
