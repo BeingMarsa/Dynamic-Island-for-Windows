@@ -7,22 +7,22 @@ A floating **Dynamic Island** desktop companion for Windows built with **Tauri v
 ## Features
 
 ### Cards & Compact States
-- **Idle Pill (`397 × 68`)**
+- **Idle Pill**
   - Live 24-hour clock and formatted date over a twinkling starfield, layered mountains, and an animated 3D ringed planet (planet rotates left-to-right; tilted ring rotates right-to-left).
   - Bottom-right subtle quick-jump pills to jump straight to **Media**, **Clipboard**, **Downloads**, or **Hardware Monitor**.
   - Incoming **Windows toast notification banners** slide across the idle view with app icon, title/body, click-to-focus source app or browser tab, dismiss control, and a 4-second expiry bar.
-- **Compact Media Pill (`363 × 57`)**
+- **Compact Media Pill**
   - Automatically appears when media is playing or active, displaying album art, browser favicon badge, track title/artist, multi-session badge, and a volume/peak-reactive 13-bar audio waveform.
   - Click track artwork/info to focus the media app or browser tab; click the waveform to toggle play/pause.
-- **Expanded Media Card (`394 × 136`)**
+- **Expanded Media Card**
   - Windows **SMTC** (System Media Transport Controls) integration supporting multiple simultaneous sessions with a session switcher (`prev / next`).
   - Centered interactive seek bar (`210px`) with snug elapsed/total timestamps, Play/Pause/Prev/Next controls, per-app volume slider & mute toggle (with dynamic speaker level icons), audio-reactive waveform, and click-anywhere-on-card focus redirection.
-- **Clipboard LIFO Stack (`394 × 193`)**
+- **Clipboard LIFO Stack**
   - Automatically captures copied text (`CF_UNICODETEXT`) into an up-to-7 item LIFO stack (`Clear All` button, per-item remove `×`, hover lift/highlight, and click-to-re-copy with `"Copied!"` feedback). Always stays available in the card rotation.
-- **Liquid-Fill Downloads Tracker (`394 × 136`)**
+- **Liquid-Fill Downloads Tracker**
   - Tracks active, paused, and recently completed downloads from **Chrome / Edge** (via the companion extension) plus a native **Windows Downloads folder fallback** with magic-byte file-type detection (`ZIP`, `RAR`, `7Z`, `PDF`, `EXE`, `MSI`, `MKV`, `MP4`, `JPG`, `PNG`, etc.).
   - Animated rising liquid-fill vessels with meniscus waves and rising bubbles, speed (`Mb/s`), dynamic extension badges, ETA readout, secondary/tertiary mini vessels, and automatic promotion of the next active download when the top download is paused/interrupted.
-- **Hardware Monitor (`394 × 136`)**
+- **Hardware Monitor**
   - Live telemetry tiles with animated fill bars for **CPU %**, **RAM (used / total GB)**, **Storage %**, **GPU %** (Windows PDH counters), **Battery % / Charging status**, and **Network throughput (`Mb/s`)**.
 
 ### UI Themes & Instant Revert
