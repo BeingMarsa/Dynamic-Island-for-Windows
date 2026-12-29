@@ -156,5 +156,5 @@ Release artifacts are output under `src-tauri\target\release\`:
 
 ## Developer
 
-Created by **@BeingMarsa** (GitHub · X · Instagram · YouTube · Figma — also linked directly at the bottom of the Settings panel).
+Created by **@BeingMarsa** using **Antigravity**(GitHub · X · Instagram · YouTube · Figma).
 
